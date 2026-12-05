@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paneli i administratorit | HOMEORA</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">HOMEORA</a>
+
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="produktet.html">Produktet</a></li>
+        <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+        <li><a href="kontakti.html">Kontakti</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-veprime">
+      <a href="produktet.html">Kërko</a>
+      <a href="llogaria.html">Llogaria</a>
+      <a href="shporta.html">Shporta (0)</a>
+    </div>
+  </header>
+
+  <main>
+
+    <h1>Paneli i administratorit</h1>
+
+    <section id="produktet">
+      <h2>Produktet</h2>
+
+      <table border="1">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Emri</th>
+            <th>Kategoria</th>
+            <th>Çmimi</th>
+            <th>Stoku</th>
+            <th>Veprimet</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Kolltuku Cove</td>
+            <td>Kolltukë</td>
+            <td>1.350 €</td>
+            <td>12</td>
+            <td><button type="button">Ndrysho</button> <button type="button">Fshij</button></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Llamba Ora</td>
+            <td>Ndriçim</td>
+            <td>620 €</td>
+            <td>25</td>
+            <td><button type="button">Ndrysho</button> <button type="button">Fshij</button></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Tavolina Riven</td>
+            <td>Tavolina</td>
+            <td>1.080 €</td>
+            <td>9</td>
+            <td><button type="button">Ndrysho</button> <button type="button">Fshij</button></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Shto produkt të ri</h3>
+
+      <form action="#" method="post" enctype="multipart/form-data">
+        <label for="pr-emri">Emri i produktit</label><br>
+        <input type="text" id="pr-emri" name="emri" required><br><br>
+
+        <label for="pr-kategoria">Kategoria</label><br>
+        <select id="pr-kategoria" name="kategoria" required>
+          <option value="">-- Zgjidhni --</option>
+          <option value="divane">Divanë</option>
+          <option value="kolltuke">Kolltukë</option>
+          <option value="tavolina">Tavolina</option>
+          <option value="ndricim">Ndriçim</option>
+          <option value="dekor">Dekor</option>
+        </select><br><br>
+
+        <label for="pr-cmimi">Çmimi (€)</label><br>
+        <input type="number" id="pr-cmimi" name="cmimi" min="0" step="0.01" required><br><br>
+
+        <label for="pr-stoku">Sasia në stok</label><br>
+        <input type="number" id="pr-stoku" name="stoku" min="0" required><br><br>
+
+        <label for="pr-pershkrimi">Përshkrimi</label><br>
+        <textarea id="pr-pershkrimi" name="pershkrimi" rows="4" cols="40"></textarea><br><br>
+
+        <label for="pr-foto">Fotografia</label><br>
+        <input type="file" id="pr-foto" name="foto" accept="image/*"><br><br>
+
+        <button type="submit">Ruaj produktin</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p class="copyright">&copy; 2026 HOMEORA. Të gjitha të drejtat e rezervuara.</p>
+  </footer>
+
+</body>
+</html>

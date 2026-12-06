@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klientët | HOMEORA</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">HOMEORA</a>
+    <nav class="nav">
+      <ul>
+        <li><a href="admin.html">Produktet</a></li>
+        <li><a href="admin-kategorite.html">Kategoritë</a></li>
+        <li><a href="admin-klientet.html" class="aktiv">Klientët</a></li>
+        <li><a href="index.html">Kthehu te dyqani</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Klientët</h1>
+
+    <table border="1">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Emri</th>
+          <th>Email-i</th>
+          <th>Qyteti</th>
+          <th>Porosi</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Arta Krasniqi</td>
+          <td>arta@shembull.com</td>
+          <td>Prishtinë</td>
+          <td>3</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Blerim Hoxha</td>
+          <td>blerim@shembull.com</td>
+          <td>Prizren</td>
+          <td>1</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Drita Morina</td>
+          <td>drita@shembull.com</td>
+          <td>Pejë</td>
+          <td>2</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Shto klient të ri</h2>
+
+    <form action="#" method="post">
+      <label for="kl-emri">Emri dhe mbiemri</label><br>
+      <input type="text" id="kl-emri" name="emri" required><br><br>
+
+      <label for="kl-email">Email-i</label><br>
+      <input type="email" id="kl-email" name="email" required><br><br>
+
+      <label for="kl-telefoni">Telefoni</label><br>
+      <input type="tel" id="kl-telefoni" name="telefoni"><br><br>
+
+      <label for="kl-qyteti">Qyteti</label><br>
+      <select id="kl-qyteti" name="qyteti">
+        <option value="prishtine">Prishtinë</option>
+        <option value="prizren">Prizren</option>
+        <option value="peje">Pejë</option>
+        <option value="gjakove">Gjakovë</option>
+        <option value="ferizaj">Ferizaj</option>
+      </select><br><br>
+
+      <button type="submit">Shto klientin</button>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p class="copyright">&copy; 2026 HOMEORA. Të gjitha të drejtat e rezervuara.</p>
+  </footer>
+
+</body>
+</html>

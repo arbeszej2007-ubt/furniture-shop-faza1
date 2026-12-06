@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kolltuku Cove | HOMEORA</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">HOMEORA</a>
+
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="produktet.html" class="aktiv">Produktet</a></li>
+        <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+        <li><a href="kontakti.html">Kontakti</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-veprime">
+      <a href="produktet.html">Kërko</a>
+      <a href="llogaria.html">Llogaria</a>
+      <a href="shporta.html">Shporta (0)</a>
+    </div>
+  </header>
+
+  <main>
+
+    <p><a href="index.html">Ballina</a> / <a href="produktet.html">Produktet</a> / Kolltuku Cove</p>
+
+    <section class="produkti-detaje">
+      <img src="images/kolltuk.jpg" alt="Kolltuku Cove prej druri arre" width="400">
+
+      <h1>Kolltuku Cove</h1>
+      <p>★★★★★ 4.9 (52 vlerësime)</p>
+      <p><strong>1.350 €</strong></p>
+      <p>Kolltuk relaksi me kornizë prej druri masiv arre dhe ndenjëse të mbushur me pëlhurë. I përshtatshëm për sallon, dhomë leximi apo zyrë.</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Zgjidhni ngjyrën</legend>
+          <input type="radio" id="ngjyra-natyrale" name="ngjyra" value="natyrale" checked>
+          <label for="ngjyra-natyrale">Natyrale</label>
+          <input type="radio" id="ngjyra-gjelber" name="ngjyra" value="gjelber">
+          <label for="ngjyra-gjelber">E gjelbër</label>
+          <input type="radio" id="ngjyra-zeze" name="ngjyra" value="zeze">
+          <label for="ngjyra-zeze">E zezë</label>
+        </fieldset><br>
+
+        <label for="sasia">Sasia</label>
+        <input type="number" id="sasia" name="sasia" min="1" max="10" value="1"><br><br>
+
+        <button type="submit">Shto në shportë</button>
+      </form>
+
+      <h2>Dimensionet</h2>
+      <table border="1">
+        <tbody>
+          <tr><th>Lartësia</th><td>85 cm</td></tr>
+          <tr><th>Gjerësia</th><td>78 cm</td></tr>
+          <tr><th>Thellësia</th><td>75 cm</td></tr>
+          <tr><th>Pesha</th><td>18 kg</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="vleresimet">
+      <h2>Vlerësimet e klientëve</h2>
+
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Klienti</th>
+            <th>Vlerësimi</th>
+            <th>Komenti</th>
+            <th>Data</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Arta K.</td>
+            <td>★★★★★</td>
+            <td>Shumë i rehatshëm dhe i bukur.</td>
+            <td>12.11.2026</td>
+          </tr>
+          <tr>
+            <td>Blerim H.</td>
+            <td>★★★★★</td>
+            <td>Druri është i cilësisë së lartë.</td>
+            <td>02.11.2026</td>
+          </tr>
+          <tr>
+            <td>Drita M.</td>
+            <td>★★★★☆</td>
+            <td>Ngjyra pak më e çelët se në foto.</td>
+            <td>25.10.2026</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Lini vlerësimin tuaj</h3>
+
+      <form action="#" method="post">
+        <label for="vl-emri">Emri</label><br>
+        <input type="text" id="vl-emri" name="emri" required><br><br>
+
+        <label for="vl-email">Email-i</label><br>
+        <input type="email" id="vl-email" name="email" required><br><br>
+
+        <fieldset>
+          <legend>Vlerësimi</legend>
+          <input type="radio" id="yje-5" name="vleresimi" value="5" required>
+          <label for="yje-5">5 ★</label>
+          <input type="radio" id="yje-4" name="vleresimi" value="4">
+          <label for="yje-4">4 ★</label>
+          <input type="radio" id="yje-3" name="vleresimi" value="3">
+          <label for="yje-3">3 ★</label>
+          <input type="radio" id="yje-2" name="vleresimi" value="2">
+          <label for="yje-2">2 ★</label>
+          <input type="radio" id="yje-1" name="vleresimi" value="1">
+          <label for="yje-1">1 ★</label>
+        </fieldset><br>
+
+        <label for="vl-koment">Komenti</label><br>
+        <textarea id="vl-koment" name="komenti" rows="4" cols="40" required></textarea><br><br>
+
+        <input type="checkbox" id="vl-rekomandim" name="rekomandon">
+        <label for="vl-rekomandim">E rekomandoj këtë produkt</label><br><br>
+
+        <button type="submit">Dërgo vlerësimin</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-kolonat">
+      <section>
+        <h3>HOMEORA</h3>
+        <p>Mobilje bashkëkohore, të punuara me materiale natyrale.</p>
+      </section>
+      <section>
+        <h3>Kompania</h3>
+        <ul>
+          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+          <li><a href="admin.html">Paneli i administratorit</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="copyright">&copy; 2026 HOMEORA. Të gjitha të drejtat e rezervuara.</p>
+  </footer>
+
+</body>
+</html>

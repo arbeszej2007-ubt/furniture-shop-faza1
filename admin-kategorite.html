@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kategoritë | HOMEORA</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">HOMEORA</a>
+    <nav class="nav">
+      <ul>
+        <li><a href="admin.html">Produktet</a></li>
+        <li><a href="admin-kategorite.html" class="aktiv">Kategoritë</a></li>
+        <li><a href="admin-klientet.html">Klientët</a></li>
+        <li><a href="index.html">Kthehu te dyqani</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Kategoritë</h1>
+
+    <table border="1">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Kategoria</th>
+          <th>Nr. i produkteve</th>
+          <th>Veprimi</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Divanë</td>
+          <td>4</td>
+          <td><button type="button">Fshij</button></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Kolltukë</td>
+          <td>6</td>
+          <td><button type="button">Fshij</button></td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Tavolina</td>
+          <td>3</td>
+          <td><button type="button">Fshij</button></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Shto kategori të re</h2>
+
+    <form action="#" method="post">
+      <label for="kat-emri">Emri i kategorisë</label><br>
+      <input type="text" id="kat-emri" name="emri" required><br><br>
+
+      <label for="kat-pershkrimi">Përshkrimi</label><br>
+      <textarea id="kat-pershkrimi" name="pershkrimi" rows="3" cols="40"></textarea><br><br>
+
+      <button type="submit">Shto kategorinë</button>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p class="copyright">&copy; 2026 HOMEORA. Të gjitha të drejtat e rezervuara.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shporta | HOMEORA</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">HOMEORA</a>
+
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="produktet.html">Produktet</a></li>
+        <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+        <li><a href="kontakti.html">Kontakti</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-veprime">
+      <a href="produktet.html">Kërko</a>
+      <a href="llogaria.html">Llogaria</a>
+      <a href="shporta.html" class="aktiv">Shporta (2)</a>
+    </div>
+  </header>
+
+  <main>
+
+    <h1>Shporta juaj</h1>
+
+    <section class="shporta-produktet">
+      <table border="1">
+        <caption>Produktet në shportë</caption>
+        <thead>
+          <tr>
+            <th>Produkti</th>
+            <th>Çmimi</th>
+            <th>Sasia</th>
+            <th>Totali</th>
+            <th>Veprimi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="produkti.html">Kolltuku Cove</a></td>
+            <td>1.350 €</td>
+            <td><input type="number" name="sasia1" value="1" min="1"></td>
+            <td>1.350 €</td>
+            <td><button type="button">Hiq</button></td>
+          </tr>
+          <tr>
+            <td>Llamba Ora</td>
+            <td>620 €</td>
+            <td><input type="number" name="sasia2" value="1" min="1"></td>
+            <td>620 €</td>
+            <td><button type="button">Hiq</button></td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th colspan="3">Nëntotali</th>
+            <td colspan="2">1.970 €</td>
+          </tr>
+          <tr>
+            <th colspan="3">Dërgesa</th>
+            <td colspan="2">Falas</td>
+          </tr>
+          <tr>
+            <th colspan="3">Totali</th>
+            <td colspan="2"><strong>1.970 €</strong></td>
+          </tr>
+        </tfoot>
+      </table>
+
+      <p><a href="produktet.html">&larr; Vazhdo blerjen</a></p>
+    </section>
+
+    <section class="porosia">
+      <h2>Të dhënat e dërgesës</h2>
+
+      <form action="#" method="post">
+        <label for="p-emri">Emri dhe mbiemri</label><br>
+        <input type="text" id="p-emri" name="emri" required><br><br>
+
+        <label for="p-adresa">Adresa</label><br>
+        <input type="text" id="p-adresa" name="adresa" required><br><br>
+
+        <label for="p-qyteti">Qyteti</label><br>
+        <select id="p-qyteti" name="qyteti" required>
+          <option value="">-- Zgjidhni --</option>
+          <option value="prishtine">Prishtinë</option>
+          <option value="prizren">Prizren</option>
+          <option value="peje">Pejë</option>
+          <option value="gjakove">Gjakovë</option>
+          <option value="ferizaj">Ferizaj</option>
+        </select><br><br>
+
+        <label for="p-telefoni">Telefoni</label><br>
+        <input type="tel" id="p-telefoni" name="telefoni" required><br><br>
+
+        <fieldset>
+          <legend>Mënyra e pagesës</legend>
+          <input type="radio" id="pagesa-dorezim" name="pagesa" value="dorezim" checked>
+          <label for="pagesa-dorezim">Pagesë në dorëzim</label><br>
+          <input type="radio" id="pagesa-karte" name="pagesa" value="karte">
+          <label for="pagesa-karte">Kartë bankare</label><br>
+          <input type="radio" id="pagesa-banke" name="pagesa" value="banke">
+          <label for="pagesa-banke">Transfertë bankare</label>
+        </fieldset><br>
+
+        <label for="p-shenime">Shënime për porosinë</label><br>
+        <textarea id="p-shenime" name="shenime" rows="3" cols="40"></textarea><br><br>
+
+        <button type="submit">Përfundo porosinë</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-kolonat">
+      <section>
+        <h3>HOMEORA</h3>
+        <p>Mobilje bashkëkohore, të punuara me materiale natyrale.</p>
+      </section>
+      <section>
+        <h3>Kompania</h3>
+        <ul>
+          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+          <li><a href="admin.html">Paneli i administratorit</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="copyright">&copy; 2026 HOMEORA. Të gjitha të drejtat e rezervuara.</p>
+  </footer>
+
+</body>
+</html>

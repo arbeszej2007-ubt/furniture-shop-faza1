@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ADMIN LOGIN</title>
-    <link rel="stylesheet" href="css/main.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kyçja e administratorit | HOMEORA</title>
+  <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-    <header class="header">
+
+  <header class="header">
     <a href="index.html" class="logo">HOMEORA</a>
 
     <nav class="nav">
@@ -28,17 +29,16 @@
 
   <main>
 
-    <h1>Paneli i administratorit</h1>
-
-    <section id="kycja">
-      <h2>Kyçja e administratorit</h2>
+    <section class="kycja" id="kycja">
+      <p class="nentitull">Paneli i administratorit</p>
+      <h1>Kyçu</h1>
 
       <form action="admin.html" method="post">
-        <label for="ad-email">Email-i</label><br>
-        <input type="email" id="ad-email" name="email" autocomplete="username" required><br><br>
+        <label for="ad-email">Email-i</label>
+        <input type="email" id="ad-email" name="email" autocomplete="username" required>
 
-        <label for="ad-fjalekalimi">Fjalëkalimi</label><br>
-        <input type="password" id="ad-fjalekalimi" name="fjalekalimi" autocomplete="current-password" required><br><br>
+        <label for="ad-fjalekalimi">Fjalëkalimi</label>
+        <input type="password" id="ad-fjalekalimi" name="fjalekalimi" autocomplete="current-password" required>
 
         <button type="submit">Kyçu</button>
       </form>
